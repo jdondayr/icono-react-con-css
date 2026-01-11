@@ -13,18 +13,23 @@ body {
     align-items: center;
 
     position: relative;
+    top: 200px;
 
     width: 500px;
     height: 500px;
 
+    border-radius: 100px;
+    box-shadow: 6px 6px 10px black;
+
     margin: auto;
 }
+
+.iconoreact:hover {background-color: black;}
 
             .fondo {
                 position: absolute;
 
-                width: 500px;
-                height: 500px;
+                width: 500px; height: 500px;
                 border-radius:100px;
 
                 background-color: rgb(61, 61, 66);
@@ -67,5 +72,7 @@ body {
                 padding: 12px;
 
                 color: rgb(99, 99, 248);
-                background-color: rgb(177, 168, 250)
+                background-color: rgb(177, 168, 250);
+                box-shadow: 6px 6px 10px black;
             }
+                        .react:hover {background-color: rgb(156, 144, 247);}
